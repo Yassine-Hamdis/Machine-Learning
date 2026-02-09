@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/info/Desktop/hadchi%20fsif/real-word/ml/Supervised/svm/mlruns/774463604715522264/837e8180c33248d3b4af5e00231ae7a5/artifacts
+end_time: 1754416528614
+entry_point_name: ''
+experiment_id: '774463604715522264'
+lifecycle_stage: active
+run_id: 837e8180c33248d3b4af5e00231ae7a5
+run_name: zealous-shark-971
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754416519842
+status: 3
+tags: []
+user_id: info

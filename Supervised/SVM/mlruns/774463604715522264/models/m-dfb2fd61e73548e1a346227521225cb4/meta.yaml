@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/info/Desktop/hadchi%20fsif/real-word/ml/Supervised/svm/mlruns/774463604715522264/models/m-dfb2fd61e73548e1a346227521225cb4/artifacts
+creation_timestamp: 1754416519972
+experiment_id: '774463604715522264'
+last_updated_timestamp: 1754416528600
+model_id: m-dfb2fd61e73548e1a346227521225cb4
+model_type: null
+name: model
+source_run_id: 837e8180c33248d3b4af5e00231ae7a5
+status: 2
+status_message: null

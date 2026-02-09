@@ -1,0 +1,601 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked
+1,1,3,Youssef El Idrissi,male,30.3,1,0,19.66,S
+2,0,2,Said Benkirane,male,14.0,1,0,24.9,S
+3,1,3,Salma El Idrissi,female,3.8,1,0,10.13,S
+4,1,1,Salma El Idrissi,female,,0,0,94.16,Q
+5,1,3,Omar Alaoui,male,36.5,3,1,7.29,C
+6,0,3,Salma El Idrissi,female,13.5,0,0,10.01,S
+7,0,1,Hamza El Amrani,male,,1,0,79.97,S
+8,1,3,Imane Benkirane,female,49.9,0,0,4.96,S
+9,1,3,Houda Benali,female,26.0,0,0,15.02,S
+10,1,3,Nabil Benkirane,male,53.2,0,1,12.72,S
+11,1,1,Salma El Amrani,female,33.2,0,1,62.29,S
+12,1,3,Hamza Alaoui,male,,1,0,9.34,S
+13,0,3,Khadija Haddad,female,26.8,0,0,12.24,C
+14,0,2,Rachid Benkirane,male,,1,0,27.02,Q
+15,0,3,Hassan Tahiri,male,16.8,0,1,9.07,S
+16,1,3,Laila Tahiri,female,38.7,0,2,5.59,S
+17,1,3,Khadija Haddad,female,23.6,0,0,12.48,S
+18,0,3,Ali Haddad,male,28.2,0,1,10.51,S
+19,1,1,Ali Chakir,male,38.8,0,0,89.28,C
+20,1,1,Imane Boutayeb,female,32.4,3,2,43.44,C
+21,1,3,Nadia Benali,female,29.0,0,0,19.35,S
+22,1,1,Imane Chakir,female,40.2,1,2,85.09,C
+23,0,3,Hassan El Amrani,male,41.2,1,0,8.57,S
+24,1,1,Nabil Boutayeb,male,10.6,1,0,180.13,S
+25,1,2,Said Haddad,male,37.8,1,1,29.46,C
+26,0,3,Omar Benkirane,male,39.4,0,0,5.6,Q
+27,1,2,Mona Alaoui,female,19.5,2,1,25.51,S
+28,0,3,Ilyas Chakir,male,35.4,0,0,4.0,S
+29,1,3,Nour Haddad,female,11.5,3,0,15.22,S
+30,1,1,Laila El Amrani,female,50.2,0,0,67.72,S
+31,0,3,Ali Tahiri,male,26.7,0,2,7.43,S
+32,0,3,Hamza Boutayeb,male,28.9,0,0,15.36,S
+33,1,3,Salma El Amrani,female,46.8,1,0,5.17,S
+34,0,3,Houda Haddad,female,28.0,0,2,12.39,C
+35,0,2,Nour Alaoui,female,38.4,0,0,13.14,C
+36,0,3,Houda Benkirane,female,15.3,0,0,7.67,S
+37,1,3,Khadija Benali,female,22.0,0,0,6.18,C
+38,0,3,Said El Idrissi,male,10.5,0,1,17.95,C
+39,0,3,Ilyas Haddad,male,27.1,2,3,20.27,Q
+40,1,3,Said Benali,male,44.4,0,0,8.77,S
+41,1,1,Nour Haddad,female,33.1,0,0,111.98,C
+42,0,2,Youssef El Idrissi,male,42.4,0,4,27.92,Q
+43,1,1,Laila Chakir,female,,0,0,100.41,Q
+44,1,2,Ilyas Benkirane,male,17.6,1,1,22.2,C
+45,1,1,Ali Tahiri,male,23.5,0,0,40.39,C
+46,0,3,Rachid Tahiri,male,38.0,2,0,4.86,C
+47,1,1,Omar El Idrissi,male,35.0,0,1,93.25,S
+48,1,2,Karim Haddad,male,29.8,0,0,73.72,S
+49,1,3,Omar Alaoui,male,38.7,0,0,11.14,S
+50,1,1,Ali El Amrani,male,,0,0,64.86,C
+51,0,3,Said Benali,male,29.7,0,0,21.49,S
+52,0,3,Rachid Ouazzani,male,48.3,0,0,11.0,C
+53,1,3,Rania Chakir,female,21.8,0,0,10.41,S
+54,1,1,Mona Ouazzani,female,32.6,0,0,88.5,S
+55,1,3,Salma Ouazzani,female,52.6,0,0,9.48,C
+56,1,2,Sara Chakir,female,,0,0,26.51,S
+57,0,2,Ilyas Benkirane,male,39.9,0,0,16.9,Q
+58,0,3,Rania Tahiri,female,21.5,0,0,12.22,S
+59,0,2,Ilyas El Idrissi,male,57.4,1,0,28.88,Q
+60,0,3,Ilyas Benali,male,0.4,3,1,16.12,S
+61,0,2,Said Benkirane,male,14.1,2,0,25.89,S
+62,1,2,Sara Chakir,female,15.2,3,0,13.99,S
+63,0,3,Ilyas Ouazzani,male,52.7,0,3,9.61,S
+64,1,3,Said Boutayeb,male,34.9,1,1,19.74,S
+65,1,1,Said Benkirane,male,26.3,0,0,68.63,Q
+66,0,3,Hamza Alaoui,male,12.1,1,0,7.01,S
+67,0,1,Ilyas Benkirane,male,35.1,2,0,49.63,Q
+68,1,1,Laila Alaoui,female,31.6,0,0,52.56,C
+69,1,3,Mona Ouazzani,female,,4,0,8.87,Q
+70,1,2,Laila Ouazzani,female,9.1,0,0,18.71,S
+71,1,3,Ali Haddad,male,,0,0,18.2,S
+72,1,2,Sara Haddad,female,33.0,0,0,26.79,S
+73,1,3,Said Boutayeb,male,34.4,1,0,10.44,Q
+74,0,2,Khadija Ouazzani,female,31.0,0,0,53.33,S
+75,0,2,Imane Ouazzani,female,27.9,0,1,54.74,S
+76,1,1,Khadija El Idrissi,female,5.2,0,2,73.47,S
+77,1,3,Ali Benali,male,30.7,1,2,11.42,Q
+78,0,2,Omar Ouazzani,male,15.5,0,0,40.25,S
+79,1,1,Ilyas Alaoui,male,30.6,1,1,74.06,S
+80,0,2,Hassan El Idrissi,male,36.5,0,0,14.73,
+81,0,3,Rachid Benali,male,20.5,0,0,12.99,S
+82,0,3,Omar El Idrissi,male,15.7,0,0,14.3,C
+83,1,3,Nadia Boutayeb,female,43.9,0,0,11.81,S
+84,0,2,Mona El Idrissi,female,34.9,3,0,20.73,
+85,1,3,Imane Boutayeb,female,21.1,0,0,9.25,S
+86,1,3,Said Benali,male,0.4,0,0,7.9,S
+87,1,1,Imane Alaoui,female,29.3,0,0,70.96,
+88,0,3,Said El Idrissi,male,38.8,0,0,16.8,S
+89,1,3,Ilyas El Idrissi,male,45.7,0,1,18.44,C
+90,1,2,Houda El Amrani,female,,0,0,39.21,C
+91,0,3,Ilyas El Amrani,male,21.0,0,0,12.45,S
+92,1,3,Salma Alaoui,female,23.8,2,0,13.11,S
+93,0,3,Ilyas Ouazzani,male,41.7,0,0,9.95,Q
+94,0,1,Mona Alaoui,female,13.6,0,0,77.62,S
+95,0,2,Mona Benkirane,female,28.4,0,0,22.91,C
+96,0,2,Rachid El Idrissi,male,17.0,3,1,29.34,S
+97,0,3,Salma Chakir,female,,0,0,24.69,S
+98,1,2,Omar Chakir,male,8.2,0,1,42.47,C
+99,1,3,Nour Alaoui,female,35.3,0,0,8.72,S
+100,0,3,Karim Benkirane,male,23.0,0,0,8.28,C
+101,0,3,Omar Benali,male,26.9,0,0,7.08,S
+102,1,1,Laila Tahiri,female,37.4,0,1,92.92,S
+103,0,3,Imane Benali,female,46.0,0,0,11.7,S
+104,0,3,Imane Benali,female,6.2,0,1,5.61,S
+105,0,3,Hassan Haddad,male,44.0,0,0,12.15,C
+106,0,2,Karim Benali,male,37.8,0,1,23.89,S
+107,1,3,Khadija Alaoui,female,25.9,1,0,17.69,C
+108,1,3,Rania Benkirane,female,49.7,0,2,10.65,C
+109,0,2,Nadia Tahiri,female,32.6,0,0,59.64,S
+110,0,3,Nabil Boutayeb,male,48.1,1,2,8.33,S
+111,0,2,Khadija El Idrissi,female,21.7,0,0,26.74,
+112,1,1,Nour El Amrani,female,17.9,0,0,90.19,S
+113,1,2,Laila Tahiri,female,47.1,0,0,45.77,S
+114,0,1,Ali Ouazzani,male,60.3,0,0,100.32,S
+115,1,1,Ali Haddad,male,38.9,0,1,48.84,S
+116,1,1,Karim Benkirane,male,42.5,0,0,86.07,S
+117,1,2,Khadija Benkirane,female,23.4,3,0,30.27,S
+118,0,3,Hassan Haddad,male,11.4,0,2,8.42,C
+119,1,1,Nabil Ouazzani,male,26.8,1,0,61.73,
+120,1,1,Rachid Ouazzani,male,51.0,0,0,160.94,Q
+121,1,3,Sara El Amrani,female,4.0,4,0,8.55,S
+122,1,3,Rachid Boutayeb,male,23.1,0,0,7.13,Q
+123,1,3,Sara Benali,female,3.2,0,1,12.9,S
+124,1,3,Ali El Amrani,male,31.5,0,1,10.54,S
+125,1,1,Imane Benali,female,42.2,0,1,77.61,S
+126,0,2,Houda Boutayeb,female,12.6,0,0,41.01,S
+127,1,1,Hassan El Amrani,male,24.3,3,0,97.27,S
+128,0,1,Omar Haddad,male,48.6,1,0,92.47,S
+129,0,2,Nour Boutayeb,female,28.8,0,0,44.12,S
+130,0,1,Hassan El Idrissi,male,12.7,0,2,89.61,S
+131,0,3,Rachid Benkirane,male,11.6,0,3,7.81,S
+132,1,3,Hassan Haddad,male,1.8,0,2,8.65,S
+133,0,3,Laila Benkirane,female,40.8,4,0,8.12,S
+134,1,2,Said Alaoui,male,19.6,0,1,32.63,Q
+135,0,2,Said Ouazzani,male,44.7,0,1,19.49,S
+136,0,1,Youssef El Amrani,male,42.1,0,0,38.44,S
+137,1,3,Omar Ouazzani,male,,0,0,10.36,S
+138,0,3,Nabil Benali,male,22.6,5,0,5.86,S
+139,0,3,Khadija Benkirane,female,40.9,1,0,4.58,S
+140,1,3,Karim Alaoui,male,32.1,0,2,11.61,S
+141,0,2,Ali Benkirane,male,33.7,1,0,22.57,S
+142,0,3,Rachid Benali,male,6.9,0,0,12.2,S
+143,1,2,Laila Tahiri,female,42.6,0,0,24.26,C
+144,0,3,Imane El Amrani,female,,0,1,6.38,C
+145,0,3,Hamza Chakir,male,0.4,0,0,6.08,S
+146,0,3,Nabil Ouazzani,male,21.4,1,0,8.14,S
+147,1,1,Nour El Amrani,female,35.9,0,0,71.71,S
+148,1,2,Nadia Ouazzani,female,59.4,0,0,21.58,C
+149,0,2,Rachid Chakir,male,,2,0,26.81,C
+150,1,3,Karim El Idrissi,male,,0,0,5.41,S
+151,1,1,Khadija Benkirane,female,59.7,1,0,80.46,Q
+152,1,2,Ilyas Chakir,male,32.2,2,0,14.64,S
+153,0,2,Karim Boutayeb,male,26.3,1,0,27.76,S
+154,0,2,Karim Ouazzani,male,14.9,3,0,39.65,S
+155,0,1,Omar Boutayeb,male,15.9,0,3,123.82,S
+156,0,3,Salma El Amrani,female,50.7,0,0,19.85,S
+157,1,3,Laila El Amrani,female,26.2,1,0,5.37,Q
+158,1,3,Nour Haddad,female,22.5,0,4,13.55,S
+159,0,2,Hassan El Idrissi,male,22.9,4,0,48.6,S
+160,1,2,Youssef El Idrissi,male,52.0,1,0,44.41,S
+161,0,3,Rania Benali,female,21.7,1,1,6.9,C
+162,1,1,Salma Chakir,female,38.8,0,0,94.32,C
+163,0,3,Houda Tahiri,female,33.7,0,0,21.04,S
+164,0,2,Ali El Amrani,male,33.3,0,0,16.48,S
+165,1,3,Houda Ouazzani,female,17.7,0,1,12.1,S
+166,0,1,Omar Alaoui,male,39.2,0,0,124.83,S
+167,1,1,Karim Benali,male,52.5,0,0,60.55,S
+168,1,1,Khadija Tahiri,female,29.3,1,0,101.01,C
+169,1,1,Rania El Amrani,female,17.1,0,2,52.13,S
+170,1,3,Youssef Haddad,male,11.9,3,0,7.23,S
+171,0,2,Ali Haddad,male,32.7,0,0,21.64,C
+172,1,3,Said Boutayeb,male,26.2,0,0,10.8,S
+173,1,3,Khadija El Idrissi,female,28.5,2,0,9.64,S
+174,1,1,Sara Ouazzani,female,30.2,1,0,117.18,S
+175,0,3,Ilyas Alaoui,male,9.3,0,0,6.87,S
+176,0,2,Hamza Tahiri,male,40.9,1,0,28.47,S
+177,1,2,Laila Haddad,female,33.3,0,1,44.06,
+178,1,3,Ilyas Benkirane,male,29.0,0,0,12.51,S
+179,1,2,Houda Alaoui,female,33.2,4,0,17.66,S
+180,1,1,Ali Ouazzani,male,43.0,2,1,104.39,S
+181,0,2,Youssef Benali,male,,1,0,24.77,S
+182,0,3,Imane Ouazzani,female,18.1,0,0,11.67,C
+183,0,3,Ali Benali,male,46.3,0,0,11.28,C
+184,0,3,Omar Benkirane,male,23.9,0,0,16.29,Q
+185,1,1,Ali El Amrani,male,19.8,0,0,83.82,S
+186,0,3,Mona El Idrissi,female,8.1,3,0,4.76,S
+187,0,3,Omar El Idrissi,male,30.1,0,0,5.78,S
+188,0,3,Nour Benkirane,female,,0,0,13.4,S
+189,0,3,Said Boutayeb,male,22.7,1,1,9.02,S
+190,0,2,Ilyas Benkirane,male,36.3,0,0,47.29,S
+191,0,3,Nabil Benali,male,30.5,1,0,11.16,S
+192,1,3,Mona El Idrissi,female,44.2,0,0,7.41,S
+193,0,3,Laila Boutayeb,female,34.3,0,0,15.42,S
+194,0,3,Youssef Benali,male,24.3,0,1,7.24,S
+195,0,2,Rachid Benkirane,male,25.4,0,0,13.2,C
+196,1,2,Imane Alaoui,female,22.9,0,4,68.49,Q
+197,1,2,Mona Chakir,female,39.0,2,0,13.97,C
+198,0,3,Rachid Benali,male,30.3,1,0,12.9,S
+199,1,3,Rania Benkirane,female,24.2,0,0,14.56,S
+200,0,2,Sara Benali,female,41.8,0,0,31.82,S
+201,1,3,Rania Haddad,female,31.3,1,0,5.1,C
+202,1,3,Laila Tahiri,female,23.5,0,0,15.01,C
+203,0,3,Salma Haddad,female,8.8,0,0,5.62,S
+204,0,3,Nabil El Idrissi,male,36.1,1,2,5.84,S
+205,1,2,Khadija El Idrissi,female,33.3,1,0,25.96,S
+206,0,3,Nabil Boutayeb,male,30.7,3,0,13.71,S
+207,1,2,Imane Haddad,female,23.9,2,0,33.83,S
+208,0,3,Hassan Alaoui,male,18.3,0,4,13.83,C
+209,0,3,Ali Benali,male,26.8,0,0,8.37,S
+210,0,3,Said El Idrissi,male,33.2,0,0,9.33,Q
+211,0,1,Omar Haddad,male,28.2,0,2,50.76,S
+212,0,3,Nour Benali,female,28.0,0,0,8.81,S
+213,1,2,Karim Haddad,male,,0,1,38.03,S
+214,1,2,Sara Benkirane,female,34.7,0,0,26.61,C
+215,0,2,Said Tahiri,male,33.3,1,2,36.28,S
+216,1,1,Nadia Boutayeb,female,19.5,3,0,63.61,S
+217,0,3,Nour Ouazzani,female,,2,1,7.89,Q
+218,0,3,Hamza El Idrissi,male,41.1,0,0,10.16,S
+219,0,3,Rachid Tahiri,male,41.4,0,1,9.25,S
+220,0,3,Rachid Benali,male,28.2,0,0,12.67,S
+221,0,3,Karim Benkirane,male,27.3,0,0,10.74,
+222,0,3,Rachid Benali,male,13.8,3,1,20.06,S
+223,1,3,Sara Chakir,female,40.6,0,0,9.16,S
+224,0,2,Ali Tahiri,male,0.4,1,0,27.39,S
+225,1,3,Omar Tahiri,male,24.5,0,0,6.6,C
+226,0,3,Nadia Chakir,female,25.2,0,1,10.09,Q
+227,0,2,Ali Haddad,male,42.0,2,0,39.42,S
+228,0,3,Youssef Alaoui,male,30.0,0,0,7.44,S
+229,0,2,Hassan El Idrissi,male,16.5,0,0,29.41,S
+230,0,2,Nour Tahiri,female,10.0,1,1,39.99,Q
+231,0,3,Said Tahiri,male,19.8,0,0,9.51,S
+232,0,3,Mona Chakir,female,31.5,0,0,8.12,Q
+233,1,2,Rachid Benkirane,male,30.8,0,1,44.28,C
+234,0,2,Salma Haddad,female,27.2,0,0,31.19,S
+235,1,1,Youssef Benali,male,20.4,0,0,93.75,C
+236,1,2,Rania Benkirane,female,27.1,0,0,47.93,S
+237,0,3,Rania Chakir,female,44.0,2,0,15.81,Q
+238,0,3,Salma Boutayeb,female,14.6,0,0,8.7,S
+239,1,2,Hamza Boutayeb,male,30.5,0,0,24.31,C
+240,0,2,Sara Benali,female,,1,0,33.61,S
+241,0,2,Ali El Idrissi,male,37.8,2,2,28.45,S
+242,0,3,Karim El Idrissi,male,23.6,1,0,4.68,C
+243,0,2,Rachid Boutayeb,male,,3,0,49.97,C
+244,0,2,Ali El Idrissi,male,19.5,0,1,30.23,S
+245,1,1,Rachid Alaoui,male,30.1,0,0,107.4,S
+246,1,3,Salma Benkirane,female,51.8,1,2,6.26,Q
+247,0,3,Hamza Boutayeb,male,56.5,4,0,16.74,S
+248,0,2,Hamza Benali,male,6.1,0,0,23.71,C
+249,0,3,Said Haddad,male,39.8,1,3,9.58,S
+250,0,2,Omar Chakir,male,57.3,0,0,17.13,S
+251,1,2,Omar El Amrani,male,22.4,0,2,28.06,C
+252,1,1,Sara Boutayeb,female,33.6,1,0,72.97,Q
+253,0,2,Omar Boutayeb,male,51.1,1,0,27.86,C
+254,1,1,Khadija Ouazzani,female,23.1,0,0,95.34,S
+255,0,3,Houda Haddad,female,36.3,0,2,10.24,S
+256,0,3,Rania Benali,female,29.2,3,0,14.77,S
+257,1,3,Salma Chakir,female,3.0,0,0,8.29,S
+258,1,2,Ilyas Ouazzani,male,34.8,0,1,20.14,S
+259,0,3,Rachid El Amrani,male,27.4,0,0,9.92,S
+260,0,3,Rachid Ouazzani,male,43.0,0,0,12.86,Q
+261,1,2,Khadija El Amrani,female,59.3,0,2,49.36,S
+262,0,3,Youssef Alaoui,male,39.6,0,0,13.85,S
+263,0,1,Said Haddad,male,24.9,0,0,39.48,S
+264,0,2,Sara Ouazzani,female,,0,0,34.88,C
+265,0,3,Houda Benkirane,female,32.8,0,2,17.93,C
+266,0,3,Ali El Idrissi,male,44.3,0,0,10.25,C
+267,0,3,Omar Alaoui,male,,0,0,8.13,S
+268,1,3,Ali Benali,male,13.7,0,0,11.32,Q
+269,0,2,Ali Benkirane,male,1.4,2,0,24.53,S
+270,1,3,Nadia Tahiri,female,38.5,2,1,12.91,S
+271,0,2,Rachid Boutayeb,male,29.7,2,3,29.84,S
+272,0,3,Imane Ouazzani,female,21.0,0,0,17.46,S
+273,1,2,Youssef El Idrissi,male,19.8,1,1,36.63,C
+274,0,2,Hassan El Idrissi,male,22.0,1,0,22.46,S
+275,0,3,Khadija Alaoui,female,17.0,0,0,12.74,Q
+276,1,2,Salma Ouazzani,female,25.5,0,0,43.62,S
+277,0,2,Rachid Tahiri,male,23.1,2,0,23.9,Q
+278,1,1,Nour Ouazzani,female,49.5,1,0,67.47,S
+279,1,3,Houda Chakir,female,34.5,1,0,3.98,S
+280,1,1,Mona Boutayeb,female,18.5,0,0,114.82,S
+281,1,1,Karim El Amrani,male,21.8,0,1,63.24,Q
+282,0,2,Khadija Chakir,female,46.8,1,0,12.84,S
+283,0,1,Rania Benkirane,female,36.3,0,0,39.43,S
+284,0,3,Mona Benali,female,34.1,0,0,9.15,S
+285,1,1,Ilyas Tahiri,male,40.1,0,0,108.45,C
+286,0,3,Omar Ouazzani,male,52.2,0,2,9.65,C
+287,0,1,Hamza Ouazzani,male,13.0,1,1,96.62,S
+288,1,1,Hassan Haddad,male,19.6,0,1,51.49,Q
+289,0,3,Ali Chakir,male,5.6,1,0,5.85,Q
+290,1,1,Sara El Amrani,female,36.9,0,0,114.01,S
+291,1,1,Said Alaoui,male,24.7,1,0,97.41,C
+292,0,2,Karim Benkirane,male,20.6,0,0,29.64,C
+293,0,2,Imane Ouazzani,female,19.3,2,0,50.1,C
+294,0,3,Karim Haddad,male,39.7,0,1,6.84,S
+295,1,1,Nabil Haddad,male,28.0,0,2,67.62,S
+296,0,3,Hassan Benali,male,22.6,1,0,15.08,S
+297,0,3,Nabil Boutayeb,male,47.6,0,0,20.86,S
+298,0,3,Sara Alaoui,female,15.4,0,0,10.03,S
+299,0,2,Rachid Boutayeb,male,12.3,0,1,58.73,S
+300,0,3,Said Ouazzani,male,66.3,0,0,7.86,S
+301,1,2,Houda Haddad,female,24.9,0,0,34.23,S
+302,1,2,Mona El Idrissi,female,22.4,0,0,27.98,C
+303,1,3,Rania Alaoui,female,19.8,0,0,5.3,S
+304,1,2,Houda Tahiri,female,28.1,0,1,33.26,S
+305,0,3,Youssef Alaoui,male,41.0,0,0,14.52,S
+306,0,3,Karim Tahiri,male,40.5,0,0,9.42,S
+307,1,3,Youssef El Amrani,male,37.6,0,0,9.72,
+308,0,3,Hassan Boutayeb,male,26.1,0,1,17.46,S
+309,0,2,Hassan Benali,male,9.1,2,0,18.2,C
+310,1,3,Laila Boutayeb,female,34.0,1,0,5.49,S
+311,0,3,Ilyas El Idrissi,male,,0,0,7.7,Q
+312,0,3,Youssef Benkirane,male,45.0,0,0,6.2,
+313,0,2,Nadia Tahiri,female,27.6,1,0,51.4,S
+314,0,2,Sara Ouazzani,female,41.2,1,1,33.96,S
+315,1,1,Hassan Haddad,male,24.6,0,0,56.62,C
+316,0,3,Youssef Chakir,male,29.2,0,0,7.82,S
+317,0,3,Said Ouazzani,male,12.7,0,0,31.41,S
+318,0,3,Sara Haddad,female,25.6,0,3,7.83,S
+319,1,3,Karim Boutayeb,male,,0,0,7.37,S
+320,0,3,Nabil Ouazzani,male,27.6,0,0,11.29,C
+321,0,3,Rachid Haddad,male,40.8,0,0,12.91,S
+322,1,1,Salma Chakir,female,56.4,1,1,87.42,S
+323,1,1,Sara Benali,female,48.5,0,0,55.62,C
+324,1,2,Ali Chakir,male,25.7,1,0,18.87,C
+325,0,3,Nabil Ouazzani,male,19.8,2,0,12.69,C
+326,0,3,Imane Haddad,female,20.9,0,0,9.79,S
+327,0,1,Imane Alaoui,female,16.3,2,0,41.49,S
+328,0,3,Nabil Chakir,male,30.5,0,1,15.97,
+329,0,3,Nabil Ouazzani,male,35.9,0,0,13.64,S
+330,0,2,Hassan Ouazzani,male,32.6,0,1,27.24,S
+331,1,3,Nour Alaoui,female,32.7,0,0,9.01,Q
+332,0,2,Ilyas Chakir,male,,0,0,32.91,S
+333,1,2,Hassan Alaoui,male,28.2,1,0,22.79,S
+334,1,3,Rania Boutayeb,female,19.6,2,2,5.83,
+335,1,1,Nour Tahiri,female,54.1,0,2,91.02,C
+336,1,2,Karim Boutayeb,male,44.7,0,0,16.87,S
+337,1,1,Sara El Amrani,female,17.3,3,0,93.53,C
+338,1,3,Ali Boutayeb,male,17.3,0,0,5.62,S
+339,0,3,Karim Benali,male,21.8,0,0,9.61,S
+340,1,3,Rachid Haddad,male,30.5,0,2,9.47,C
+341,1,2,Nabil Benkirane,male,47.6,1,0,61.21,S
+342,0,2,Nabil Ouazzani,male,44.2,0,0,19.6,S
+343,0,3,Karim Alaoui,male,44.9,0,0,5.68,S
+344,0,3,Youssef Benkirane,male,45.2,0,0,7.72,C
+345,0,2,Ilyas Alaoui,male,45.5,1,1,19.14,S
+346,0,3,Rania Alaoui,female,40.3,1,2,7.9,S
+347,0,3,Ali Haddad,male,36.4,2,0,11.83,S
+348,1,2,Nabil Alaoui,male,28.3,0,1,40.85,S
+349,0,3,Imane Alaoui,female,5.6,0,3,19.42,C
+350,1,2,Ali El Idrissi,male,28.2,2,0,22.34,S
+351,0,3,Houda Boutayeb,female,55.2,0,1,28.73,
+352,1,2,Laila Benali,female,22.4,0,0,66.29,S
+353,0,3,Omar Tahiri,male,21.2,0,0,9.22,C
+354,0,3,Youssef Chakir,male,44.2,0,0,4.0,S
+355,1,1,Nabil El Amrani,male,31.1,1,0,77.38,C
+356,0,3,Hamza El Idrissi,male,23.3,3,0,10.29,
+357,1,1,Ilyas Benali,male,51.8,0,0,31.89,C
+358,0,3,Youssef El Idrissi,male,38.7,0,0,10.3,S
+359,1,2,Hamza Ouazzani,male,40.6,2,0,27.69,S
+360,1,1,Imane Tahiri,female,22.1,0,1,58.42,S
+361,0,2,Rachid Tahiri,male,37.0,0,1,38.55,S
+362,1,2,Youssef Tahiri,male,35.3,0,0,44.85,S
+363,0,2,Ilyas Benali,male,40.9,2,0,24.7,C
+364,1,3,Khadija El Amrani,female,46.1,0,0,10.96,S
+365,1,2,Hassan Benkirane,male,45.8,2,1,23.09,S
+366,1,3,Imane Benali,female,32.4,0,1,7.3,S
+367,0,3,Imane El Amrani,female,39.7,0,0,10.32,C
+368,1,1,Ilyas El Idrissi,male,14.0,1,1,98.63,S
+369,1,1,Omar El Idrissi,male,,0,0,63.86,Q
+370,0,2,Salma Tahiri,female,39.6,0,0,12.38,C
+371,0,3,Nadia Haddad,female,24.6,2,1,12.64,Q
+372,0,3,Salma Haddad,female,19.2,0,0,5.28,S
+373,1,1,Rachid Chakir,male,29.2,0,1,84.0,C
+374,0,2,Said Chakir,male,13.0,1,0,61.12,C
+375,0,1,Youssef Chakir,male,34.8,1,0,79.46,S
+376,0,3,Sara Tahiri,female,34.1,1,1,6.21,S
+377,0,3,Nadia Alaoui,female,16.7,0,1,5.57,S
+378,0,2,Rachid Chakir,male,30.7,1,0,47.91,S
+379,1,2,Sara Benali,female,44.9,0,2,29.8,S
+380,0,3,Youssef El Amrani,male,,0,0,12.41,S
+381,0,2,Omar Chakir,male,44.1,2,0,43.45,S
+382,1,2,Houda Chakir,female,27.9,2,2,29.42,S
+383,0,3,Karim Chakir,male,,0,1,8.84,S
+384,1,2,Nabil Haddad,male,24.5,0,0,20.54,S
+385,0,3,Salma Tahiri,female,38.3,0,2,3.0,S
+386,1,2,Nour Haddad,female,62.9,0,0,16.35,S
+387,1,1,Nadia Boutayeb,female,49.7,0,0,77.8,Q
+388,0,3,Sara Benkirane,female,52.2,0,3,9.32,S
+389,1,1,Nour Haddad,female,,0,0,94.01,S
+390,0,2,Sara Alaoui,female,7.4,0,0,28.52,S
+391,1,2,Youssef Benkirane,male,27.2,1,0,31.97,S
+392,0,1,Hassan El Amrani,male,23.9,0,0,109.63,C
+393,1,2,Salma Boutayeb,female,47.5,3,0,21.06,S
+394,0,3,Youssef Boutayeb,male,53.6,0,0,8.91,S
+395,1,2,Hamza Tahiri,male,,2,0,15.77,S
+396,0,2,Khadija Ouazzani,female,30.5,1,0,44.27,C
+397,1,3,Rania Boutayeb,female,37.8,2,0,10.15,S
+398,1,1,Youssef El Idrissi,male,23.2,0,2,97.32,S
+399,1,3,Nadia Benkirane,female,21.2,0,0,18.53,S
+400,1,3,Rachid Haddad,male,20.5,0,0,15.4,S
+401,1,2,Karim Chakir,male,,0,0,29.29,Q
+402,0,3,Rania Boutayeb,female,17.3,0,0,13.7,C
+403,1,3,Hassan Ouazzani,male,45.9,0,0,5.64,S
+404,0,3,Karim El Amrani,male,,0,0,11.9,Q
+405,1,2,Mona Chakir,female,40.5,1,0,31.71,S
+406,1,3,Hassan Ouazzani,male,,0,0,5.23,S
+407,1,3,Rania Haddad,female,20.6,0,1,17.07,S
+408,0,3,Rachid Tahiri,male,18.6,1,0,7.55,S
+409,1,2,Nabil El Amrani,male,36.0,2,0,39.43,S
+410,0,1,Hamza Haddad,male,15.6,0,0,67.63,C
+411,0,2,Laila Tahiri,female,19.8,0,0,44.64,S
+412,1,1,Mona Benali,female,28.4,0,0,135.22,S
+413,1,1,Khadija Ouazzani,female,32.2,3,4,57.4,C
+414,0,3,Hamza Benkirane,male,,0,0,5.42,S
+415,1,1,Youssef Chakir,male,24.7,1,0,75.9,C
+416,0,3,Hamza Alaoui,male,38.2,0,0,14.04,S
+417,0,3,Hamza Benkirane,male,48.8,3,0,8.62,Q
+418,1,2,Ali El Amrani,male,2.6,0,0,23.47,S
+419,1,3,Salma Benkirane,female,48.3,1,0,12.16,S
+420,0,3,Karim Haddad,male,42.3,0,2,3.31,S
+421,0,2,Laila Boutayeb,female,14.8,2,0,23.0,Q
+422,1,1,Nadia Tahiri,female,9.5,0,0,45.99,Q
+423,0,3,Salma El Idrissi,female,35.8,1,1,11.25,Q
+424,1,2,Imane Haddad,female,24.1,0,0,22.35,
+425,1,2,Sara Ouazzani,female,31.9,0,0,19.2,S
+426,1,2,Nadia Boutayeb,female,,0,0,26.04,S
+427,1,2,Mona Tahiri,female,24.8,0,2,16.67,C
+428,0,3,Ilyas Benali,male,32.3,1,2,9.95,S
+429,0,3,Imane Ouazzani,female,36.6,0,2,7.61,S
+430,0,3,Rania Benali,female,42.4,0,0,8.6,S
+431,1,3,Sara Benkirane,female,54.6,0,2,7.51,S
+432,0,3,Youssef El Idrissi,male,53.7,0,0,14.4,S
+433,0,2,Imane El Amrani,female,33.4,0,0,28.72,S
+434,0,3,Karim Benali,male,26.7,0,0,12.33,S
+435,0,3,Houda Boutayeb,female,63.1,1,0,12.12,S
+436,1,1,Youssef Benkirane,male,,0,3,57.95,S
+437,0,3,Said Benkirane,male,36.0,5,1,12.56,S
+438,0,3,Omar Benkirane,male,,1,0,11.5,S
+439,0,3,Rania Ouazzani,female,40.9,2,1,11.34,S
+440,1,3,Nadia Benali,female,,0,1,8.53,S
+441,0,3,Ilyas Haddad,male,23.6,0,0,8.43,S
+442,1,1,Sara Haddad,female,11.4,0,0,109.54,S
+443,0,3,Nabil Tahiri,male,,0,0,23.94,Q
+444,0,3,Karim Haddad,male,30.9,0,2,7.17,S
+445,1,1,Salma Tahiri,female,9.1,0,1,99.07,S
+446,0,3,Mona Alaoui,female,17.5,0,0,8.64,C
+447,0,3,Nour El Amrani,female,28.9,0,3,13.69,C
+448,1,3,Salma Haddad,female,12.4,0,0,11.92,S
+449,0,3,Nour Tahiri,female,12.6,4,0,15.28,S
+450,1,3,Rachid Alaoui,male,18.4,0,0,3.27,S
+451,1,1,Nabil El Idrissi,male,10.4,2,0,62.9,S
+452,0,2,Karim El Idrissi,male,38.6,5,2,20.2,S
+453,1,3,Laila Alaoui,female,16.2,1,1,9.58,C
+454,0,3,Rachid Ouazzani,male,,4,0,7.49,S
+455,1,1,Imane Chakir,female,,5,0,61.91,S
+456,1,1,Khadija Ouazzani,female,13.3,1,1,105.09,Q
+457,1,3,Rania Benkirane,female,30.6,1,0,21.4,S
+458,1,2,Rania Tahiri,female,23.3,0,1,9.7,S
+459,0,3,Ali Boutayeb,male,14.2,0,0,8.83,Q
+460,1,1,Salma El Idrissi,female,25.3,0,0,90.64,Q
+461,1,1,Hassan Chakir,male,,0,1,80.15,S
+462,0,3,Hassan El Amrani,male,39.9,0,0,8.71,S
+463,0,1,Said El Idrissi,male,44.3,0,0,46.56,S
+464,1,2,Rachid Chakir,male,14.7,1,1,20.58,S
+465,0,2,Ilyas Tahiri,male,24.3,0,0,40.09,S
+466,1,1,Karim El Idrissi,male,37.4,1,1,123.02,S
+467,0,3,Nabil Tahiri,male,46.4,0,0,10.39,
+468,1,2,Imane Benkirane,female,0.4,0,0,21.47,S
+469,1,1,Omar El Amrani,male,47.8,1,0,83.12,S
+470,0,3,Youssef Benkirane,male,27.7,0,1,9.08,S
+471,0,3,Khadija Chakir,female,51.4,0,0,12.44,C
+472,0,2,Omar Benali,male,24.1,0,1,31.45,S
+473,0,3,Laila El Idrissi,female,18.4,1,0,7.8,S
+474,0,3,Youssef Haddad,male,30.6,0,0,10.79,S
+475,0,2,Rania Haddad,female,,0,0,18.72,
+476,0,2,Salma Benkirane,female,30.4,1,3,41.65,Q
+477,0,3,Omar El Idrissi,male,0.4,0,0,16.05,S
+478,0,2,Hamza Benali,male,39.6,1,0,18.72,S
+479,1,1,Houda Benali,female,7.5,0,0,94.67,S
+480,0,2,Nadia Boutayeb,female,16.3,1,0,20.18,S
+481,0,2,Omar Benkirane,male,13.8,0,0,46.06,S
+482,0,3,Karim Benkirane,male,4.3,3,0,14.36,S
+483,0,3,Nour Tahiri,female,12.5,3,1,9.12,S
+484,1,2,Omar Boutayeb,male,16.2,1,0,44.66,S
+485,0,3,Sara Haddad,female,21.4,0,1,8.42,S
+486,1,1,Hamza Alaoui,male,29.3,1,1,61.86,S
+487,1,2,Ilyas Ouazzani,male,25.3,5,2,23.9,S
+488,1,2,Ilyas Boutayeb,male,,1,1,28.36,S
+489,1,2,Karim Boutayeb,male,,1,1,26.36,C
+490,1,1,Rania Alaoui,female,,0,0,85.09,S
+491,0,3,Omar El Idrissi,male,43.3,0,1,7.82,S
+492,0,3,Sara Boutayeb,female,31.9,1,0,13.58,C
+493,0,3,Youssef Boutayeb,male,38.7,0,0,15.04,S
+494,1,3,Rachid Benali,male,42.5,0,1,8.2,S
+495,0,3,Hassan Benali,male,49.1,0,0,5.65,S
+496,0,3,Rachid Boutayeb,male,,0,3,13.36,S
+497,0,3,Salma Alaoui,female,25.5,2,1,15.77,S
+498,0,3,Sara El Idrissi,female,26.2,0,1,9.37,S
+499,1,2,Houda Haddad,female,50.6,4,2,17.93,S
+500,1,3,Omar Tahiri,male,51.9,0,0,11.13,S
+501,1,2,Nour Tahiri,female,51.6,0,2,55.21,S
+502,1,1,Nadia Boutayeb,female,0.4,1,0,37.77,S
+503,1,3,Omar El Idrissi,male,26.9,1,0,12.11,Q
+504,1,3,Imane El Amrani,female,0.4,1,4,8.82,S
+505,0,3,Hassan Benkirane,male,40.2,1,0,7.1,S
+506,0,3,Hamza Benkirane,male,30.8,1,0,12.21,Q
+507,0,3,Said Chakir,male,30.7,0,3,5.95,C
+508,0,3,Ilyas Boutayeb,male,28.1,0,0,11.26,S
+509,0,3,Omar Tahiri,male,48.2,0,0,16.91,S
+510,1,3,Youssef Boutayeb,male,25.9,0,0,10.73,Q
+511,0,3,Said Haddad,male,44.5,1,0,7.04,S
+512,1,3,Omar Boutayeb,male,37.8,0,1,4.91,C
+513,1,1,Said Tahiri,male,35.0,1,3,47.91,S
+514,1,1,Imane Benkirane,female,,0,1,38.3,S
+515,0,1,Hassan Tahiri,male,31.5,0,4,151.7,C
+516,1,1,Rachid El Amrani,male,14.7,0,1,72.4,C
+517,0,3,Laila Boutayeb,female,40.0,2,3,6.58,C
+518,1,1,Omar El Amrani,male,40.0,1,0,47.6,S
+519,0,3,Laila Benkirane,female,28.0,1,0,6.53,Q
+520,0,3,Houda Alaoui,female,,3,0,8.74,S
+521,0,1,Nabil Haddad,male,,0,2,47.89,S
+522,0,1,Imane Benkirane,female,12.1,0,1,156.42,S
+523,0,3,Houda El Amrani,female,28.0,0,0,7.42,S
+524,0,3,Karim Alaoui,male,23.8,0,0,7.31,S
+525,1,1,Nour El Amrani,female,,0,0,90.48,S
+526,1,2,Sara El Amrani,female,34.5,1,0,53.59,S
+527,1,1,Rania El Amrani,female,18.2,0,0,135.86,S
+528,0,1,Ilyas Benkirane,male,23.9,0,0,65.82,S
+529,1,3,Imane Chakir,female,33.4,1,3,11.08,C
+530,0,3,Salma Tahiri,female,34.9,0,0,10.62,S
+531,0,3,Karim El Idrissi,male,34.5,0,0,12.36,S
+532,0,3,Omar Haddad,male,61.3,0,0,11.08,S
+533,1,1,Khadija El Idrissi,female,22.9,2,0,54.84,S
+534,1,2,Ilyas El Idrissi,male,33.5,0,0,18.12,S
+535,1,2,Youssef El Amrani,male,13.1,2,0,32.18,
+536,0,3,Nabil El Idrissi,male,36.7,0,1,6.23,S
+537,0,3,Nour Boutayeb,female,46.1,1,2,17.25,C
+538,0,3,Karim El Amrani,male,47.0,0,0,10.16,S
+539,0,3,Laila Benali,female,21.1,4,0,6.63,S
+540,0,2,Rania Chakir,female,26.1,1,1,26.38,S
+541,1,2,Imane El Amrani,female,47.7,0,1,24.49,S
+542,1,3,Said Haddad,male,28.7,1,0,9.49,S
+543,1,1,Rachid Benali,male,43.4,0,2,116.79,S
+544,1,1,Ilyas Boutayeb,male,16.4,2,1,44.89,C
+545,0,2,Imane El Amrani,female,49.4,1,0,14.21,S
+546,0,3,Karim Alaoui,male,44.4,3,0,11.45,S
+547,0,3,Said Alaoui,male,36.5,2,2,9.32,S
+548,0,3,Nadia Alaoui,female,18.8,1,0,10.67,S
+549,1,2,Mona Alaoui,female,27.8,1,0,35.84,S
+550,1,3,Laila Chakir,female,32.1,0,0,9.3,S
+551,1,2,Rania Alaoui,female,33.7,1,0,41.31,S
+552,0,3,Sara El Amrani,female,28.5,1,0,7.0,S
+553,0,3,Rania Ouazzani,female,26.9,3,1,10.26,Q
+554,1,2,Nabil El Idrissi,male,32.7,1,1,21.52,S
+555,0,2,Said Ouazzani,male,49.5,0,0,19.09,S
+556,0,3,Mona Ouazzani,female,,1,0,12.79,S
+557,1,2,Hamza El Idrissi,male,10.8,0,0,37.67,C
+558,0,3,Hamza Alaoui,male,8.4,0,0,4.6,S
+559,1,1,Laila Benkirane,female,20.4,4,0,51.07,S
+560,1,3,Rania El Amrani,female,5.6,0,0,11.24,S
+561,0,3,Omar El Amrani,male,37.7,0,0,15.34,S
+562,1,3,Said Benali,male,31.3,0,1,7.66,C
+563,1,3,Khadija Haddad,female,26.4,0,0,9.29,S
+564,1,2,Rachid El Amrani,male,20.5,0,0,17.05,S
+565,1,3,Imane Benali,female,32.2,0,0,27.3,S
+566,1,2,Nabil El Idrissi,male,32.5,0,2,36.28,S
+567,0,3,Ali El Idrissi,male,34.6,0,0,14.3,S
+568,0,2,Ilyas Ouazzani,male,19.8,3,0,39.03,S
+569,0,2,Omar Chakir,male,39.1,1,0,43.58,C
+570,1,1,Rania Ouazzani,female,9.4,1,0,102.03,Q
+571,1,1,Youssef Benali,male,47.5,0,1,69.96,S
+572,1,3,Ali Haddad,male,0.4,2,1,13.47,Q
+573,0,3,Ali Haddad,male,,0,0,10.32,S
+574,1,3,Laila Ouazzani,female,13.2,1,0,16.8,S
+575,1,1,Youssef Benali,male,41.1,1,0,59.61,S
+576,1,1,Nadia El Amrani,female,,0,0,64.43,S
+577,0,2,Ali El Idrissi,male,55.5,0,1,39.08,S
+578,0,3,Karim El Idrissi,male,8.4,0,0,16.68,S
+579,0,3,Said El Amrani,male,58.4,0,0,10.6,S
+580,1,3,Khadija Tahiri,female,36.3,0,0,7.52,S
+581,1,1,Nadia Tahiri,female,30.4,0,0,76.28,Q
+582,0,3,Said Chakir,male,36.1,0,2,8.19,S
+583,0,3,Hassan Haddad,male,,0,1,21.36,S
+584,0,3,Mona Ouazzani,female,42.5,2,0,14.33,S
+585,0,2,Rachid El Amrani,male,0.4,0,0,49.75,S
+586,0,2,Karim Alaoui,male,46.7,2,0,33.85,S
+587,1,1,Mona Alaoui,female,33.2,0,1,64.07,C
+588,0,2,Rania Tahiri,female,7.4,0,2,47.97,S
+589,0,3,Youssef Benali,male,40.6,2,0,19.38,C
+590,1,3,Ali El Amrani,male,13.0,0,0,12.62,S
+591,0,1,Youssef Benali,male,32.5,0,0,79.23,Q
+592,1,2,Khadija Benkirane,female,33.3,2,0,46.23,S
+593,0,3,Hamza Benali,male,20.9,0,1,8.62,S
+594,1,3,Houda Haddad,female,39.1,0,0,13.58,S
+595,1,3,Mona Haddad,female,15.7,1,0,7.52,Q
+596,1,1,Khadija Haddad,female,32.7,1,0,54.27,S
+597,0,2,Laila Haddad,female,22.3,1,0,37.63,S
+598,1,3,Nour Tahiri,female,27.4,2,0,11.45,S
+599,1,2,Sara Haddad,female,56.9,1,0,64.26,C
+600,0,3,Hassan Benkirane,male,31.6,0,0,8.94,C

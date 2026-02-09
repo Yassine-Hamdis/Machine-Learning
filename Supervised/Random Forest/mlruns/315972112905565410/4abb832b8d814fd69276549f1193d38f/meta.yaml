@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/info/Desktop/hadchi%20fsif/real-word/ml/Supervised/Random%20Forest/mlruns/315972112905565410/4abb832b8d814fd69276549f1193d38f/artifacts
+end_time: 1754396929808
+entry_point_name: ''
+experiment_id: '315972112905565410'
+lifecycle_stage: active
+run_id: 4abb832b8d814fd69276549f1193d38f
+run_name: rf_random_search
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754396912930
+status: 3
+tags: []
+user_id: info

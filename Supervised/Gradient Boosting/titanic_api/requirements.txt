@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+joblib
+numpy
+pydantic
+catboost
+xgboost
+lightgbm
